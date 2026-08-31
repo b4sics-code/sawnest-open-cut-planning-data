@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title description">
+  <title id="title">Plywood equal rip-width chart for a 48-inch sheet</title>
+  <desc id="description">Maximum equal finished rip widths for two through eight strips from an exact 48-inch usable plywood sheet at zero, one-sixteenth, three-thirty-seconds, and one-eighth inch saw kerf.</desc>
+  <rect width="1200" height="720" fill="#f3efe5"/>
+  <rect x="42" y="42" width="1116" height="636" fill="#fffdf8" stroke="#1f2d31" stroke-width="3"/>
+  <rect x="42" y="42" width="1116" height="146" fill="#1f2d31"/>
+  <rect x="42" y="42" width="14" height="146" fill="#e9663b"/>
+
+  <text x="78" y="93" fill="#f8f4ea" font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="700">Plywood equal rip-width chart</text>
+  <text x="78" y="128" fill="#ccd5d2" font-family="Arial, Helvetica, sans-serif" font-size="19">Maximum equal strips from an exact 48-inch usable sheet width · no edge trim</text>
+  <text x="78" y="161" fill="#f2a184" font-family="Consolas, Menlo, monospace" font-size="16">equal width = [48 − ((strip count − 1) × kerf)] ÷ strip count</text>
+
+  <g font-family="Consolas, Menlo, monospace">
+    <rect x="78" y="220" width="1044" height="50" fill="#26383d"/>
+    <text x="100" y="252" fill="#f8f4ea" font-size="15" font-weight="700">STRIPS</text>
+    <text x="270" y="252" fill="#f8f4ea" font-size="15" font-weight="700">NO KERF</text>
+    <text x="472" y="252" fill="#f8f4ea" font-size="15" font-weight="700">1/16 IN KERF</text>
+    <text x="692" y="252" fill="#f8f4ea" font-size="15" font-weight="700">3/32 IN KERF</text>
+    <text x="912" y="252" fill="#f8f4ea" font-size="15" font-weight="700">1/8 IN KERF</text>
+
+    <g fill="none" stroke="#d2ccc0" stroke-width="1">
+      <path d="M78 270H1122M78 326H1122M78 382H1122M78 438H1122M78 494H1122M78 550H1122M78 606H1122M78 662H1122"/>
+      <path d="M228 220V662M438 220V662M658 220V662M878 220V662"/>
+    </g>
+
+    <g fill="#1f2d31" font-size="18">
+      <text x="111" y="307" font-weight="700">2</text><text x="276" y="307">24</text><text x="487" y="307">23 31/32</text><text x="707" y="307">23 61/64</text><text x="927" y="307">23 15/16</text>
+      <text x="111" y="363" font-weight="700">3</text><text x="276" y="363">16</text><text x="487" y="363">15 61/64</text><text x="707" y="363">15 15/16</text><text x="927" y="363">15 29/32</text>
+      <text x="111" y="419" font-weight="700">4</text><text x="276" y="419">12</text><text x="487" y="419">11 61/64</text><text x="707" y="419">11 59/64</text><text x="927" y="419">11 29/32</text>
+      <text x="111" y="475" font-weight="700">5</text><text x="276" y="475">9 19/32</text><text x="487" y="475">9 35/64</text><text x="707" y="475">9 33/64</text><text x="927" y="475">9 1/2</text>
+      <text x="111" y="531" font-weight="700">6</text><text x="276" y="531">8</text><text x="487" y="531">7 15/16</text><text x="707" y="531">7 59/64</text><text x="927" y="531">7 57/64</text>
+      <text x="111" y="587" font-weight="700">7</text><text x="276" y="587">6 27/32</text><text x="487" y="587">6 51/64</text><text x="707" y="587">6 49/64</text><text x="927" y="587">6 3/4</text>
+      <text x="111" y="643" font-weight="700">8</text><text x="276" y="643">6</text><text x="487" y="643">5 15/16</text><text x="707" y="643">5 29/32</text><text x="927" y="643">5 57/64</text>
+    </g>
+  </g>
+
+  <rect x="78" y="662" width="1044" height="1" fill="#1f2d31"/>
+  <text x="78" y="695" fill="#53666a" font-family="Arial, Helvetica, sans-serif" font-size="13">Conservative shop fractions rounded down to 1/64 in · measure the actual sheet and kerf before cutting</text>
+  <text x="1122" y="695" text-anchor="end" fill="#c84b25" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700">SAWNEST.COM · CC BY 4.0</text>
+</svg>
