@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use these datasets or teaching assets, please cite SawNest."
 title: "SawNest open cut-planning data"
 type: dataset
-version: 1.0.0
-date-released: 2026-08-25
+version: 1.1.0
+date-released: 2026-09-10
 authors:
   - name: SawNest
 url: "https://sawnest.com/benchmarks"

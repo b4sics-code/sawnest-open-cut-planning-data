@@ -10,6 +10,11 @@ This package contains versioned, inspectable data behind free resources at [SawN
 - `data/4x8-plywood-sheet-yield.csv` - repeated-rectangle yield examples for common finished sizes.
 - `assets/plywood-equal-rip-width-chart.svg` - a reusable CC BY 4.0 reference chart.
 - `assets/sawnest-plywood-rip-width-classroom-worksheet.pdf` - a printable two-page student worksheet and answer key.
+- `assets/woodworking-cut-list-template.xlsx` - a native Excel cut-list workbook with filters, validation dropdowns, 40 blank part rows, and automatic totals.
+
+## Excel cut-list template
+
+The versioned workbook is also available from its canonical download page: [Free cutting list template for Excel](https://sawnest.com/templates/woodworking-cut-list-template). Enter finished dimensions in the twelve-column parts table, keep kerf and edge trim separate, and move the completed material group into a sheet or board optimizer.
 
 ## Equal-rip formula
 
@@ -29,12 +34,12 @@ Project fixtures intentionally state their construction exclusions. A valid rect
 
 Preferred attribution:
 
-> SawNest. *SawNest open cut-planning data*, version 1.0.0 (2026). https://sawnest.com/benchmarks
+> SawNest. *SawNest open cut-planning data*, version 1.1.0 (2026). https://sawnest.com/benchmarks
 
 Machine-readable citation metadata is in `CITATION.cff`.
 
 ## License
 
-The datasets, chart, and worksheet in this package are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit SawNest and link to the relevant canonical resource when practical. No followed link is required as a condition of reuse.
+The datasets, chart, worksheet, and Excel template in this package are licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Credit SawNest and link to the relevant canonical resource when practical. No followed link is required as a condition of reuse.
 
 Corrections are welcome. See `CONTRIBUTING.md` for the minimum reproducible information to include.
