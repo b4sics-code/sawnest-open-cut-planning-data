@@ -16,6 +16,13 @@ This package contains versioned, inspectable data behind free resources at [SawN
 
 The versioned workbook is also available from its canonical download page: [Free cutting list template for Excel](https://sawnest.com/templates/woodworking-cut-list-template). Enter finished dimensions in the twelve-column parts table, keep kerf and edge trim separate, and move the completed material group into a sheet or board optimizer.
 
+## Apply the data
+
+- Plan plywood and other sheet goods with the [free cut-list optimizer](https://sawnest.com/cut-list-optimizer).
+- Plan boards, trim, and molding with the [linear cut-list optimizer](https://sawnest.com/tools/board-cut-optimizer).
+- Check blade-width allowances with the [saw kerf calculator](https://sawnest.com/tools/saw-kerf-calculator).
+- Estimate rough-lumber volume and cost with the [board-foot calculator](https://sawnest.com/tools/board-foot-calculator).
+
 ## Equal-rip formula
 
 ```text
